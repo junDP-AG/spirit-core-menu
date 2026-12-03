@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://spirit-core-lab.junseo7901.chatgpt.site/",
+      "permanent": false
+    }
+  ]
+}
